@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="Illustrated perfume garden with citrus, blossoms, and a small stone atelier">
+  <defs>
+    <linearGradient id="island" x2="0" y2="1"><stop stop-color="#e4d6c5"/><stop offset="1" stop-color="#c9b59f"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fcf7ec" stop-opacity=".78"/><stop offset="1" stop-color="#d9c7a7" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#fff7dd"/><stop offset="1" stop-color="#f2e9dd" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.8" height="1.8"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="#f2e9dd"/>
+  <circle cx="1370" cy="430" r="460" fill="url(#sun)"/>
+  <ellipse cx="1225" cy="805" rx="510" ry="93" fill="#8c7660" opacity=".14" filter="url(#shadow)"/>
+  <path d="M690 695 1100 475l470 153-411 245z" fill="#b79d83" opacity=".55"/>
+  <path d="m720 653 409-226 425 142-415 234z" fill="url(#island)" stroke="#efe2d0" stroke-width="7"/>
+  <path d="m720 653 419 150v70L720 726z" fill="#b7a18a"/><path d="m1139 803 415-234v62l-415 242z" fill="#a99178"/>
+  <path d="M886 627c58-77 139-76 204-38s116 36 175 1" fill="none" stroke="#a1a481" stroke-width="38" stroke-linecap="round"/>
+  <path d="M935 648c65-30 135-19 202 18 44 24 86 19 128-8" fill="none" stroke="#77836e" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#78846c"><ellipse cx="918" cy="558" rx="36" ry="13" transform="rotate(-43 918 558)"/><ellipse cx="972" cy="524" rx="40" ry="14" transform="rotate(18 972 524)"/><ellipse cx="1012" cy="572" rx="32" ry="12" transform="rotate(-25 1012 572)"/><ellipse cx="1068" cy="537" rx="38" ry="13" transform="rotate(35 1068 537)"/><ellipse cx="1135" cy="586" rx="39" ry="14" transform="rotate(-22 1135 586)"/><ellipse cx="1180" cy="560" rx="34" ry="12" transform="rotate(22 1180 560)"/></g>
+  <g fill="#d6ad66" stroke="#c79852" stroke-width="5"><circle cx="1000" cy="604" r="36"/><circle cx="1190" cy="609" r="31"/><circle cx="1300" cy="576" r="27"/></g>
+  <g fill="#d9b9ba"><circle cx="1082" cy="562" r="8"/><circle cx="1099" cy="570" r="8"/><circle cx="1086" cy="580" r="8"/><circle cx="1112" cy="552" r="7"/><circle cx="1272" cy="634" r="7"/><circle cx="1287" cy="639" r="8"/></g>
+  <g transform="translate(1340 490)"><path d="M0 91V-32h130V91z" fill="#d9c6ae"/><path d="M-16-32 65-83l82 51z" fill="#af8f78"/><path d="M23 8h31v83H23zM76 8h31v83H76z" fill="#917b69"/><path d="M14 91h104" stroke="#eee2d2" stroke-width="9"/></g>
+  <g fill="#efe0d5" opacity=".85"><circle cx="775" cy="479" r="8"/><circle cx="1486" cy="449" r="6"/><circle cx="823" cy="395" r="5"/><circle cx="1428" cy="385" r="9"/></g>
+</svg>

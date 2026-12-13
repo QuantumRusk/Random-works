@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="Serein No. 01 perfume bottle on a softly lit stone plinth">
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#fff7e9"/><stop offset="1" stop-color="#f2e9dd" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fffdf7" stop-opacity=".94"/><stop offset=".3" stop-color="#dfcbb0" stop-opacity=".62"/><stop offset=".7" stop-color="#fffdf6" stop-opacity=".85"/><stop offset="1" stop-color="#bda991" stop-opacity=".75"/></linearGradient>
+    <linearGradient id="juice" x2="0" y2="1"><stop stop-color="#dec89d"/><stop offset="1" stop-color="#bc9863"/></linearGradient>
+    <linearGradient id="cap" x2="1" y2="1"><stop stop-color="#9c8065"/><stop offset=".5" stop-color="#c4aa88"/><stop offset="1" stop-color="#80664f"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="32"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="#f2e9dd"/><circle cx="1240" cy="450" r="500" fill="url(#glow)"/>
+  <ellipse cx="1220" cy="840" rx="310" ry="56" fill="#806d58" opacity=".2" filter="url(#shadow)"/>
+  <path d="m930 729 249-135 318 103-248 150z" fill="#d5c5b1"/><path d="m930 729 319 118v53L930 781z" fill="#bda98f"/><path d="m1249 847 248-150v52l-248 151z" fill="#aa947a"/>
+  <g transform="translate(1116 301)">
+    <path d="M65 180h194q32 0 36 39l28 288q3 38-39 46l-216 0q-42-8-39-46l28-288q4-39 36-39z" fill="url(#glass)" stroke="#b7a58d" stroke-width="7"/>
+    <path d="M50 409h263l10 99q3 29-33 36H72q-37-7-34-36z" fill="url(#juice)" opacity=".77"/>
+    <path d="M102 180v-70h120v70" fill="#b49678" stroke="#9a8068" stroke-width="6"/>
+    <path d="M111 112V-15q0-19 20-19h62q20 0 20 19v127z" fill="url(#cap)" stroke="#80664f" stroke-width="5"/>
+    <path d="M128 211v246" stroke="#fffefa" stroke-width="12" stroke-linecap="round" opacity=".56"/>
+    <rect x="75" y="311" width="235" height="94" rx="3" fill="#eee4d6" opacity=".91"/>
+  </g>
+  <g fill="#d7b5b2"><circle cx="1040" cy="674" r="11"/><circle cx="1061" cy="685" r="10"/><circle cx="1051" cy="701" r="10"/></g>
+  <g fill="#7b846d"><ellipse cx="1037" cy="725" rx="48" ry="14" transform="rotate(-25 1037 725)"/><ellipse cx="1380" cy="666" rx="52" ry="15" transform="rotate(24 1380 666)"/></g>
+</svg>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f2e9dd" />
+    <meta name="description" content="Meet Serein No. 01, a quiet study in citrus, white flowers and warm woods." />
+    <title>Serein — No. 01, Soft Hour</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="top">
+      <div id="world" aria-label="Scroll through the making of Serein No. 01"></div>
+      <a class="sound-note" href="#scent-notes" aria-label="Skip to scent notes">
+        <span class="sound-note__dot"></span> A scent in four scenes
+      </a>
+      <section class="notes" id="scent-notes" aria-labelledby="notes-heading">
+        <div class="notes__intro">
+          <p class="eyebrow">The composition</p>
+          <h2 id="notes-heading">A garden, just<br /><em>after the rain.</em></h2>
+          <p>Bright at first, tender in the middle, and quietly warm long after it settles.</p>
+        </div>
+        <div class="notes__stack" aria-label="Scent notes">
+          <article class="note-card note-card--top"><span>01 / Opening</span><h3>Bergamot</h3><p>Green citrus · pink pepper</p><i class="note-orb note-orb--citrus" aria-hidden="true"></i></article>
+          <article class="note-card note-card--heart"><span>02 / Heart</span><h3>Jasmine</h3><p>White petals · neroli</p><i class="note-orb note-orb--flower" aria-hidden="true"></i></article>
+          <article class="note-card note-card--base"><span>03 / Dry down</span><h3>Cedarwood</h3><p>Soft musk · vetiver</p><i class="note-orb note-orb--wood" aria-hidden="true"></i></article>
+        </div>
+        <div class="notes__seal"><span>EAU DE PARFUM</span><b>Made slowly.<br />Worn close.</b><span>50 ML · 1.7 FL OZ</span></div>
+      </section>
+      <footer class="footer"><a class="footer__wordmark" href="#top">SEREIN</a><span>Small rituals, lasting impressions.</span><a href="mailto:hello@serein.example">Get in touch ↗</a></footer>
+    </main>
+    <aside class="bag" id="bag" aria-live="polite" aria-label="Shopping bag">
+      <span class="bag__icon" aria-hidden="true">✳</span><span class="bag__count">0</span>
+    </aside>
+    <div class="toast" role="status" aria-live="polite">No. 01 added to your bag</div>
+    <script src="assets/scrub-engine.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
