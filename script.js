@@ -1,5 +1,5 @@
 // Set this to true after all four dives and three frame-locked connectors are in assets/vid/.
-const USE_SCRUB_CLIPS = false;
+const USE_SCRUB_CLIPS = true;
 const sections = [
   {
     id: "garden",
